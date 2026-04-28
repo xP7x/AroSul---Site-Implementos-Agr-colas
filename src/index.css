@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-terra: #3B2314;
+  --color-solo: #8B5E3C;
+  --color-trigo: #D4A853;
+  --color-mata: #1F3A2D;
+  --color-ceu: #E8E0D0;
+  --color-ferro: #2C2C2C;
+  --color-accent: #E05C1A;
+  
+  --font-display: "Anton", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-ceu text-ferro font-sans antialiased overflow-x-hidden;
+    cursor: default;
+  }
+}
+
+.splittype-word {
+  overflow: hidden;
+}
+
+.splittype-char {
+  transform: translateY(100%);
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
